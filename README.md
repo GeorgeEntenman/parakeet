@@ -1,4 +1,4 @@
-# crispy
+# parakeet
 
 هذا المشروع يستخدم:
 - Python و Flask لبناء واجهات API للتعامل مع Google Sheets
